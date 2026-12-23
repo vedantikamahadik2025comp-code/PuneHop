@@ -1,0 +1,37 @@
+.routeMap{margin-bottom:18px;min-width:0}
+.fit{font-size:14px;padding:7px 11px;background:#eaf6f3;color:#006b5f}
+.viewport{position:relative;isolation:isolate;overflow:hidden;height:clamp(270px,34vh,390px);background-color:#e6efeb;background-image:linear-gradient(#d2e3dc 1px,transparent 1px),linear-gradient(90deg,#d2e3dc 1px,transparent 1px);background-size:32px 32px;border-radius:14px;margin:13px 0;touch-action:none;cursor:grab;user-select:none}
+.viewport:active{cursor:grabbing}
+.tiles,.markers,.viewport svg.overlay{width:100%;height:100%;position:absolute;inset:0;pointer-events:none}
+.tiles img{position:absolute;top:0;left:0;width:256px;height:256px;filter:saturate(.75);max-width:none}
+.placePin,.zoom,.mapCredit{position:absolute;box-shadow:0 2px 6px #12394140}
+.placePin{pointer-events:auto;transform:translate(-50%,-50%);border:3px solid white;border-radius:50%;height:31px;width:31px;padding:0;color:white;font-weight:bold;font-size:14px}
+.placePin:hover,.placePin:focus{z-index:2;transform:translate(-50%,-50%) scale(1.12)}
+.zoom{right:10px;top:10px;border-radius:10px;overflow:hidden}
+.zoom button{font-size:22px;width:36px;height:36px;padding:0;border-radius:0}
+.zoom button+button{border-top:1px solid #d9e7e4}
+.mapCredit{bottom:0;right:0;background:#fffffff2;padding:2px 6px;font-size:12px}
+.legs{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:9px}
+.legs button{padding:6px 9px;font-size:14px;gap:7px;border:1px solid #d4e2e0}
+.legs button:before{content:'';background:var(--mode);height:5px;width:16px;border-radius:4px}
+.legs button[aria-pressed=true]{border-color:var(--mode)}
+.mapStatus{font-weight:600;color:#173840}
+.grid>*{min-width:0}
+.viewport .actor{filter:drop-shadow(0 0 1.5px white) drop-shadow(0 1px 1.8px #18334966)}
+.tripLine{transition:opacity .15s}
+.tripLine.dim{opacity:.29}
+.tripLine.lit{opacity:1}
+.tripLine.lit polyline:first-child{stroke-width:13}
+.tripLine.lit polyline:nth-child(2){stroke-width:7}
+.legs .lit{border-color:var(--mode);background:#f1f7fa}
+.legs button:before{display:none}
+.legs button svg{width:28px;height:25px}
+.legs button{border-bottom:3px solid var(--mode);padding:5px 8px}
+.rideTip{position:absolute;z-index:5;pointer-events:none;max-width:min(265px,94%);border-left:5px solid;box-shadow:0 4px 16px #1229344a;padding:10px 13px;background:white;border-radius:10px;line-height:1.4;font-size:14px}
+.rideTip span{display:block;color:#465968;font-size:13px}
+.pauseRide{position:absolute;bottom:9px;left:9px;font-size:13px;padding:6px 9px;box-shadow:0 1px 6px #12343c33}
+.actor .limb,.actor .swing{animation:stride .53s ease-in-out infinite alternate;transform-origin:0px 3px}
+.actor .swing{transform-origin:0px -7px;animation-direction:alternate-reverse}
+.actor .far{animation-delay:-.53s}
+.still .actor *{animation-play-state:paused}
+@keyframes stride{from{transform:rotate(-30deg)}to{transform:rotate(30deg)}}

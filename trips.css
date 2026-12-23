@@ -1,0 +1,16 @@
+.tripTools{grid-column:1/-1;display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px;padding-top:13px;border-top:1px solid #e0e9e8}
+.tripTools label{display:flex;align-items:center;gap:9px;cursor:pointer}
+.tripTools select{margin:0;width:auto;padding:6px 10px;background:#f2f8f7;font-size:14px;color:#00675e}
+.tripTools input{width:18px;height:18px;margin:0;accent-color:#00786b}
+.tripTools small{margin:0 0 0 auto}
+.tripTotal{background:#edf8f5;border-radius:12px;padding:14px 16px;margin-bottom:14px}
+.tripTotal strong{font-size:23px;display:block;text-align:right}
+.tripTotal small{margin:0}
+.trade{padding:9px 0 0;background:transparent;color:#00675e;text-decoration:underline;text-underline-offset:3px;text-align:left;font-size:14px}
+.tripTabs{display:flex;background:#edf1f1;gap:4px;padding:4px;border-radius:12px;margin-bottom:12px}
+.tripTabs button{flex:1;background:transparent;padding:9px 4px;font-size:14px}
+.tripTabs button[aria-pressed=true]{color:white;background:#00786b}
+.backups{border-top:1px solid #d4e5e0;margin-top:18px;padding-top:16px}
+.backups button{display:inline-flex;color:#00675e;border:1px solid #c8ddda;padding:10px;margin:10px 8px 0 0;font-size:14px}
+.backups textarea{display:block;width:100%;height:130px}
+@media(max-width:680px){.tripTools{gap:12px}.tripTools small{margin:0}.tripTools label{font-size:14px}.tripTools label:first-child{width:100%}.tripTools select{flex:1}.tripTotal{padding:12px}.tripTotal .row>div:last-child{flex:none}}
